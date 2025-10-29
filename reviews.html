@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reviews - Flora</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background-color: #fff7fa;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .review-card {
+        background: #ffffffcc;
+        border-radius: 20px;
+        padding: 20px;
+        border: 1px solid #ffd0e1;
+        box-shadow: 0 5px 15px rgba(255, 150, 180, 0.25);
+        transition: 0.3s;
+      }
+
+      .review-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 6px 22px rgba(255, 80, 140, 0.35);
+      }
+
+      .review-img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #ff7aa8;
+        margin-bottom: 10px;
+      }
+
+      .stars {
+        color: #ff9800;
+        font-size: 18px;
+        margin-bottom: 8px;
+      }
+
+      .background-floral {
+        position: fixed;
+        width: 220px;
+        opacity: 0.15;
+        z-index: -1;
+      }
+
+      .left-flower {
+        left: 0;
+        top: 0;
+      }
+
+      .right-flower {
+        right: 0;
+        bottom: 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Floral backgrounds -->
+    <img src="flower-bg.png" class="background-floral left-flower" />
+    <img src="flower-bg.png" class="background-floral right-flower" />
+
+    <div class="container py-5 text-center">
+      <h2 class="fw-bold text-danger">What Our Customers Say 💖</h2>
+      <p class="text-muted mb-5">Loved by thousands of flower enthusiasts!</p>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="review-card">
+            <img src="review\img1.jpg" class="review-img" />
+            <h5 class="fw-bold">Aditi Sharma</h5>
+            <div class="stars">★★★★★</div>
+            <p>
+              Beautiful flowers and quick delivery! Loved the freshness and
+              presentation 🌸
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="review-card">
+            <img src="review\img2.jpg" class="review-img" />
+            <h5 class="fw-bold">Rahul Verma</h5>
+            <div class="stars">★★★★★</div>
+            <p>Perfect bouquet for my anniversary. Highly recommended! 💐❤️</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="review-card">
+            <img src="review\img3.png" class="review-img" />
+            <h5 class="fw-bold">Sneha Patil</h5>
+            <div class="stars">★★★★★</div>
+            <p>Best flower shop! Great selection and lovely packaging 🎁💗</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="review-card">
+            <img src="review\img4.png" class="review-img" />
+            <h5 class="fw-bold">Mehul Desai</h5>
+            <div class="stars">★★★★★</div>
+            <p>Ordered for Mother’s Day, it made her so happy! 😍🌷</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="review-card">
+            <img src="review\img5.png" class="review-img" />
+            <h5 class="fw-bold">Priya Singh</h5>
+            <div class="stars">★★★★★</div>
+            <p>
+              Always freshS and premium quality flowers with great offers 🌻✨
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="review-card">
+            <img src="review/img6.png" class="review-img" />
+            <h5 class="fw-bold">Arjun Kumar</h5>
+            <div class="stars">★★★★★</div>
+            <p>Timely delivery and very professional service! 🌼😊</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="index.html" class="btn btn-danger px-4 mt-4">← Back to Home</a>
+    </div>
+  </body>
+</html>
